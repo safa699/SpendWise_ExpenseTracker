@@ -2,15 +2,15 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/navy_dark">
+    android:background="@color/app_background">
 
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
         android:clipToPadding="false"
-        android:paddingTop="16dp"
-        android:paddingBottom="96dp"
+        android:paddingTop="28dp"
+        android:paddingBottom="24dp"
         android:paddingHorizontal="20dp">
 
         <LinearLayout
@@ -22,8 +22,8 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Financial Statistics"
-                android:textColor="@color/white"
-                android:textSize="24sp"
+                android:textColor="@color/primary_text"
+                android:textSize="26sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="20dp"/>
 
@@ -40,7 +40,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="MONTHLY OVERVIEW"
-                    android:textColor="@color/muted"
+                    android:textColor="@color/secondary_text"
                     android:textSize="12sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="12dp"/>
@@ -60,7 +60,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Total Income"
-                            android:textColor="@color/muted"
+                            android:textColor="@color/secondary_text"
                             android:textSize="12sp"/>
                         <TextView
                             android:id="@+id/statsTotalIncome"
@@ -82,14 +82,14 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Total Expense"
-                            android:textColor="@color/muted"
+                            android:textColor="@color/secondary_text"
                             android:textSize="12sp"/>
                         <TextView
                             android:id="@+id/statsTotalExpense"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Rs. 0"
-                            android:textColor="@color/expense_pink"
+                            android:textColor="@color/expense_red"
                             android:textSize="16sp"
                             android:textStyle="bold"
                             android:layout_marginTop="4dp"/>
@@ -103,7 +103,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Spending by Category"
-                android:textColor="@color/white"
+                android:textColor="@color/primary_text"
                 android:textSize="18sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="12dp"/>

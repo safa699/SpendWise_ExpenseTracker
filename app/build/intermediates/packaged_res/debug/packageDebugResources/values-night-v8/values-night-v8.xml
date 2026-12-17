@@ -1,20 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="background">#080D2B</color>
-    <color name="blue_gradient">#2488E8</color>
-    <color name="card_bg">#18264F</color>
-    <color name="divider_color">#22336B</color>
-    <color name="expense_pink">#FF5C8A</color>
-    <color name="expense_red">#FF5C8A</color>
-    <color name="income_green">#20D6A4</color>
-    <color name="mint">#20D6A4</color>
+    <color name="app_background">#0B132B</color>
+    <color name="background">#0B132B</color>
+    <color name="card_bg">#1C2541</color>
+    <color name="divider_color">#1F2937</color>
+    <color name="expense_red">#EF6461</color>
+    <color name="income_green">#16A879</color>
+    <color name="mint">#18A999</color>
     <color name="muted">#94A3B8</color>
-    <color name="navy">#080D2B</color>
-    <color name="navy_card">#18264F</color>
-    <color name="navy_dark">#080D2B</color>
-    <color name="pink_gradient">#E66AB8</color>
-    <color name="teal">#20D6A4</color>
-    <color name="teal_accent">#20D6A4</color>
-    <color name="text">#FFFFFF</color>
-    <color name="white">#FFFFFF</color>
+    <color name="navy">#18A999</color>
+    <color name="navy_card">#1C2541</color>
+    <color name="navy_dark">#0B132B</color>
+    <color name="primary_navy">#18A999</color>
+    <color name="primary_text">#F4F7FB</color>
+    <color name="secondary_teal">#18A999</color>
+    <color name="secondary_text">#94A3B8</color>
+    <color name="teal">#18A999</color>
+    <color name="teal_accent">#18A999</color>
+    <color name="text">#F4F7FB</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="white">#1C2541</color>
 </resources>

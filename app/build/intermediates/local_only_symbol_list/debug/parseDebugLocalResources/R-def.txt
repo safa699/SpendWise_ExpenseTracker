@@ -1,7 +1,7 @@
 R_DEF: Internal format may change without notice
 local
+color app_background
 color background
-color blue_gradient
 color card_bg
 color divider_color
 color expense_pink
@@ -12,10 +12,14 @@ color muted
 color navy
 color navy_card
 color navy_dark
-color pink_gradient
+color primary_navy
+color primary_text
+color secondary_teal
+color secondary_text
 color teal
 color teal_accent
 color text
+color warning_orange
 color white
 drawable bg_card
 drawable bg_gradient_card

@@ -25,12 +25,12 @@
             android:layout_height="24dp"
             android:src="@android:drawable/ic_menu_view"
             android:contentDescription="Home"
-            app:tint="@color/teal_accent"/>
+            app:tint="@color/secondary_teal"/>
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Home"
-            android:textColor="@color/teal_accent"
+            android:textColor="@color/secondary_teal"
             android:textSize="11sp"
             android:layout_marginTop="2dp"/>
     </LinearLayout>
@@ -49,12 +49,12 @@
             android:layout_height="24dp"
             android:src="@android:drawable/ic_menu_manage"
             android:contentDescription="Statistics"
-            app:tint="@color/muted"/>
+            app:tint="@color/secondary_text"/>
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Stats"
-            android:textColor="@color/muted"
+            android:textColor="@color/secondary_text"
             android:textSize="11sp"
             android:layout_marginTop="2dp"/>
     </LinearLayout>
@@ -93,12 +93,12 @@
             android:layout_height="24dp"
             android:src="@android:drawable/ic_menu_agenda"
             android:contentDescription="Wallet"
-            app:tint="@color/muted"/>
+            app:tint="@color/secondary_text"/>
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Wallet"
-            android:textColor="@color/muted"
+            android:textColor="@color/secondary_text"
             android:textSize="11sp"
             android:layout_marginTop="2dp"/>
     </LinearLayout>
@@ -117,12 +117,12 @@
             android:layout_height="24dp"
             android:src="@android:drawable/ic_menu_myplaces"
             android:contentDescription="Profile"
-            app:tint="@color/muted"/>
+            app:tint="@color/secondary_text"/>
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Profile"
-            android:textColor="@color/muted"
+            android:textColor="@color/secondary_text"
             android:textSize="11sp"
             android:layout_marginTop="2dp"/>
     </LinearLayout>

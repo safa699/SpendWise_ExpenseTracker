@@ -3,15 +3,15 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/navy_dark">
+    android:background="@color/app_background">
 
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
         android:clipToPadding="false"
-        android:paddingTop="16dp"
-        android:paddingBottom="96dp"
+        android:paddingTop="28dp"
+        android:paddingBottom="24dp"
         android:paddingHorizontal="24dp">
 
         <LinearLayout
@@ -23,8 +23,8 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="User Profile &amp; Settings"
-                android:textColor="@color/white"
-                android:textSize="24sp"
+                android:textColor="@color/primary_text"
+                android:textSize="26sp"
                 android:textStyle="bold"
                 android:layout_marginBottom="20dp"/>
 
@@ -42,7 +42,7 @@
                     android:layout_height="72dp"
                     android:src="@android:drawable/ic_menu_myplaces"
                     android:contentDescription="User Avatar"
-                    app:tint="@color/teal_accent"
+                    app:tint="@color/secondary_teal"
                     android:background="@drawable/bg_input"
                     android:padding="16dp"
                     android:layout_marginBottom="16dp"/>
@@ -51,7 +51,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Logged in as"
-                    android:textColor="@color/muted"
+                    android:textColor="@color/secondary_text"
                     android:textSize="12sp"
                     android:layout_marginBottom="4dp"/>
 
@@ -60,7 +60,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="user@example.com"
-                    android:textColor="@color/white"
+                    android:textColor="@color/primary_text"
                     android:textSize="16sp"
                     android:textStyle="bold"/>
 
@@ -80,7 +80,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Dark Mode"
-                    android:textColor="@color/white"
+                    android:textColor="@color/primary_text"
                     android:textSize="16sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="12dp"/>
@@ -91,8 +91,8 @@
                     android:layout_height="48dp"
                     android:text="Manage Monthly Budget"
                     android:textAllCaps="false"
-                    android:backgroundTint="@color/navy_dark"
-                    android:textColor="@color/teal_accent"/>
+                    android:backgroundTint="@color/app_background"
+                    android:textColor="@color/secondary_teal"/>
 
             </LinearLayout>
 
@@ -104,7 +104,7 @@
                 android:textAllCaps="false"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:backgroundTint="@color/expense_pink"/>
+                android:backgroundTint="@color/expense_red"/>
 
         </LinearLayout>
     </ScrollView>

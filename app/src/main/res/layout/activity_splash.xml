@@ -4,15 +4,17 @@
     android:layout_height="match_parent"
     android:gravity="center"
     android:orientation="vertical"
-    android:background="@color/navy">
+    android:background="@color/primary_navy">
 
     <ImageView
         android:layout_width="96dp"
         android:layout_height="96dp"
         android:src="@android:drawable/ic_menu_agenda"
-        app:tint="@color/mint"
+        android:background="@drawable/bg_gradient_card"
+        android:padding="20dp"
+        app:tint="@color/white"
         android:contentDescription="SpendWise Logo"
-        android:layout_marginBottom="16dp"/>
+        android:layout_marginBottom="24dp"/>
 
     <TextView
         android:layout_width="wrap_content"
@@ -25,8 +27,8 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Smart Personal Finance &amp; Expense Tracker"
-        android:textColor="@color/mint"
+        android:text="Manage Money. Build Your Future."
+        android:textColor="@color/secondary_teal"
         android:textSize="14sp"
         android:layout_marginTop="8dp" />
 
