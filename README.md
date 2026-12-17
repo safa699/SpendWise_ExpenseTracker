@@ -191,5 +191,4 @@ Developed as an academic project to demonstrate Android application development,
 <p align="center">
   Made with ❤️ using Java and Android Studio.
 </p>
->>>>>>> 7d7d6af769ff037b836bba6b04b373b622e33c15
->>>>>>> f9ea919ba73fec05ff6ae4b3af7f4eaa5a7a7756
+
